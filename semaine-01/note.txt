@@ -4,7 +4,7 @@ A noter
 df.loc[df["age"] > 18, :] # permet aussi de renvoyer les ligen ou la permier partie est True
 
 ####################
-Sans format="mixed" la fonction en peut pas gerer - et / en meme temps
+Sans format="mixed" la fonction ne peut pas gerer - et / en meme temps
 s = pd.Series([
     "02/12/2023",
     "11-11-2023",
