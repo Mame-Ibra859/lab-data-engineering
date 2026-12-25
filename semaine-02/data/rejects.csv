@@ -1,0 +1,20 @@
+order_id,customer_id,employee_id,order_date,required_date,shipped_date,ship_via,freight,ship_name,ship_address,ship_city,ship_region,ship_postal_code,ship_country,raison
+10630,,1,1997-08-13,1997-09-10,1997-08-19,2,32.35,Königlich Essen,Maubelstr. 90,Brandenburg,,14776, Germany  ,customer_id manquant
+10636,,4,19/08/1997,1997-09-16,26/08/1997,1,1.15,Wartian Herkku,Torikatu 38,Oulu,,90110,Finland,customer_id manquant
+10466,,4,1997-03-06,1997-04-03,1997-03-13,1,11.93,Comércio Mineiro,"Av. dos Lusíadas, 23",Sao Paulo,SP,05432-043,Brazil,customer_id manquant
+11006,,3,07/04/1998,05/05/1998,15/04/1998,2,25.19,Great Lakes Food Market,2732 Baker Blvd.,Eugene,OR,  97403,usa ,customer_id manquant
+10586,,9,02/07/1997,1997-07-30,1997-07-09,1,0.48,Reggiani Caseifici,Strada Provinciale 124,Reggio Emilia,,42100,Italy,customer_id manquant
+10849,,9,1998-01-23,1998-02-20,1998-01-30,2,0.56,  KÖNIGLICH ESSEN,,brandenburg ,,14776,,customer_id manquant
+10638,,,1997-08-20,17/09/1997,1997-09-01,1,158.44,LINO-Delicateses,Ave. 5 de Mayo Porlamar,I. de Margarita,Nueva Esparta,4980,Venezuela,customer_id manquant
+10322,,7,04/10/1996,1996-11-01,1996-10-23,3,0.4,Pericles Comidas clásicas,Calle Dr. Jorge Cash 321,México D.F.,,05033,Mexico,customer_id manquant
+10470,,4,1997-03-11,08/04/1997,1997-03-14,2,64.56,Bon app',"12, rue des Bouchers",Marseille,,  13008,France,customer_id manquant
+10373,,4,1996-12-05,1997-01-02,1996-12-11,3,124.12,Hungry Owl All-Night Grocers,8 Johnstown Road,Cork,Co. Cork,,Ireland,customer_id manquant
+10935,,4,1998-03-09,1998-04-06,1998-03-18,3,47.59,Wellington Importadora,"Rua do Mercado, 12",Resende,SP,08737-363,Brazil,customer_id manquant
+10399,,8,1996-12-31,1997-01-14,1997-01-08,3,27.36,Vaffeljernet,Smagsloget 45,Århus,,  8200,Denmark,customer_id manquant
+10990,,2,1998-04-01,1998-05-13,1998-04-07,3,117.61,Ernst Handel, Kirchgasse 6  ,Graz,,8010,,customer_id manquant
+10650,,5,1997-08-29,26/09/1997,1997-09-03,3,176.81,Familia Arquibaldo,"Rua Orós, 92",Sao Paulo,SP,05442-030,Brazil,customer_id manquant
+10986,,8,1998-03-30,1998-04-27,21/04/1998,2,217.86,océano atlántico ltda. , Ing. Gustavo Moncada 8585 Piso 20-A  ,Buenos Aires,,1010,Argentina,customer_id manquant
+10740,,4,1997-11-13,11/12/1997,1997-11-25,2,81.88,White Clover Markets,1029 - 12th Ave. S.,Seattle,WA,98124,USA,customer_id manquant
+10703,,6,14/10/1997,,1997-10-20,2,152.3,  FOLK OCH FÄ HB,  ÅKERGATAN 24,Bräcke,,S-844 67,Sweden,customer_id manquant
+10723,,3,1997-10-30,1997-11-27,1997-11-25,1,21.72,White Clover Markets,1029 - 12th Ave. S.,Seattle,WA,98124,USA,customer_id manquant
+10439,,,07/02/1997,1997-03-07,1997-02-10,3,4.07,Mère Paillarde,43 rue St. Laurent,Montréal,Québec,H1J 1C3,Canada,customer_id manquant
