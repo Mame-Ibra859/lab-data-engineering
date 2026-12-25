@@ -10,28 +10,19 @@ def drop_duplicates(df: pd.DataFrame):
     return df.drop_duplicates(ignore_index=True)
 
 #Avec cette version on gere toutes les dates
-def convert_date(df: pd.DataFrame, col_dates:list[str]):
+def normalize_dates(df: pd.DataFrame, col_dates:list[str]):
     for col in col_dates:
         iso = pd.to_datetime(df[col], format="%Y-%m-%d", errors="coerce")
         fr  = pd.to_datetime(df[col], format="%d/%m/%Y", errors="coerce")
-        avant = df[col].notna().sum()
+        # avant = df[col].notna().sum()
         df[col] = iso.fillna(fr)
         # perdues = avant - df[col].notna().sum()
         # print(col, ": dates illisibles =", perdues)   # doit valoir 0
+
+        # df[col] = pd.to_datetime(df[col], dayfirst=True, format="mixed")
+
     return df
 
-
-
-def upper(df:pd.DataFrame, cols:list[str]):
-    for col in cols:
-        df[col]=df[col].str.upper()
-    return df
-
-
-def strip(df:pd.DataFrame, cols:list[str]):
-    for col in cols:
-        df[col]=df[col].str.strip()
-    return df
 
 # cleaning.py
 def split_missing(df, cols, raison):
@@ -53,7 +44,7 @@ def normalize_text(df: pd.DataFrame, cols: list[str]):
     """Retire les espaces autour, puis unifie la casse :
     pour chaque valeur, on garde l'écriture la plus fréquente."""
     for col in cols:
-        df[col] = df[col].str.strip()
+        df[col] = df[col].str.strip() # retire les espaces autour
         cle = df[col].str.lower()
         ref = df.groupby(cle)[col].agg(lambda s: s.mode().iloc[0])
         df[col] = cle.map(ref)
