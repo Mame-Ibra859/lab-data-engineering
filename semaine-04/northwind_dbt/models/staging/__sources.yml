@@ -1,0 +1,12 @@
+version: 2
+sources:
+  - name: northwind
+    database: de-lab-ibra
+    schema: northwind_raw
+    tables:
+      - name: orders
+        identifier: orders_staging
+      - name: customers
+      - name: products
+      - name: order_details
+      - name: employees

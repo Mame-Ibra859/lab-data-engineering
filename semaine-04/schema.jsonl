@@ -1,0 +1,80 @@
+[
+    {
+        "name": "customer_id",
+        "type": "STRING"
+    },
+    {
+        "name": "company_name",
+        "type": "STRING"
+    },
+    {
+        "name": "city",
+        "type": "STRING"
+    },
+    {
+        "name": "country",
+        "type": "STRING"
+    }
+]
+[
+    {
+        "name": "product_id",
+        "type": "INTEGER"
+    },
+    {
+        "name": "product_name",
+        "type": "STRING"
+    },
+    {
+        "name": "category_id",
+        "type": "INTEGER"
+    },
+    {
+        "name": "unit_price",
+        "type": "FLOAT"
+    },
+    {
+        "name": "discontinued",
+        "type": "INTEGER"
+    }
+]
+[
+    {
+        "name": "order_id",
+        "type": "INTEGER"
+    },
+    {
+        "name": "product_id",
+        "type": "INTEGER"
+    },
+    {
+        "name": "unit_price",
+        "type": "FLOAT"
+    },
+    {
+        "name": "quantity",
+        "type": "INTEGER"
+    },
+    {
+        "name": "discount",
+        "type": "FLOAT"
+    }
+]
+[
+    {
+        "name": "employee_id",
+        "type": "INTEGER"
+    },
+    {
+        "name": "last_name",
+        "type": "STRING"
+    },
+    {
+        "name": "first_name",
+        "type": "STRING"
+    },
+    {
+        "name": "title",
+        "type": "STRING"
+    }
+]
